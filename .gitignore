@@ -1,0 +1,17 @@
+# build
+*.o
+*.elf
+*.bin
+*.hex
+
+# STM32
+Debug/
+Release/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
